@@ -1,0 +1,32 @@
+{
+  "code": "600036.SH",
+  "name": "招商银行",
+  "initial_capital": 100000.0,
+  "idx": 20,
+  "cash": 52688.175,
+  "positions": [
+    {
+      "shares": 1100,
+      "price": 43.0,
+      "fee": 11.825000000000001,
+      "available_from": 21
+    }
+  ],
+  "trades": [
+    {
+      "date": "2025-09-10",
+      "side": "BUY",
+      "price": 43.0,
+      "shares": 1100,
+      "fee": 11.825000000000001,
+      "amount": 47311.825
+    }
+  ],
+  "equity_curve": [
+    {
+      "date": "2025-09-10",
+      "total": 99988.175
+    }
+  ],
+  "finished": false
+}
